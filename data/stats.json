@@ -4106,10 +4106,43 @@
           "last_ok": "2026-11-28"
         }
       }
+    },
+    {
+      "date": "2026-11-29",
+      "platforms": {
+        "instagram": {
+          "followers": 804,
+          "following": 284,
+          "posts": 572,
+          "source": "scrape",
+          "last_ok": "2026-11-29"
+        },
+        "tiktok": {
+          "followers": 163,
+          "following": 39,
+          "likes": 15000,
+          "videos": 478,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-11-29"
+        },
+        "youtube": {
+          "followers": 265,
+          "videos": 274,
+          "views": 472563,
+          "source": "scrape",
+          "last_ok": "2026-11-29"
+        },
+        "linkedin": {
+          "followers": 13,
+          "source": "scrape",
+          "last_ok": "2026-11-29"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "youtube-rss",
     "videos": [
       {
@@ -4283,9 +4316,9 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-11-28",
+    "fetched": "2026-11-29",
     "source": "youtube-innertube",
-    "total_scanned": 273,
+    "total_scanned": 274,
     "videos": [
       {
         "id": "NoQCO_MRzNY",
@@ -4301,7 +4334,7 @@
         "views": 26031,
         "kind": "short",
         "likes": 90,
-        "published": "2025-11-02"
+        "published": "2025-11-01"
       },
       {
         "id": "CS6dNGU9Evc",
@@ -4314,7 +4347,7 @@
       {
         "id": "4-lk-xDXf_A",
         "title": "Friggin packet yo #frigginpacketyo",
-        "views": 23365,
+        "views": 23367,
         "kind": "short",
         "likes": 445,
         "published": "2025-03-23"
@@ -4325,7 +4358,7 @@
         "views": 22780,
         "kind": "short",
         "likes": 71,
-        "published": "2026-04-01"
+        "published": "2026-03-31"
       },
       {
         "id": "-iPsWtoqSjQ",
@@ -4349,12 +4382,12 @@
         "views": 10153,
         "kind": "short",
         "likes": 199,
-        "published": "2025-03-20"
+        "published": "2025-03-19"
       },
       {
         "id": "8eKBn5whDy8",
         "title": "Mannequin challenge #2016 #mannequinchallenge #FBLA #ytshorts #fyp",
-        "views": 7889,
+        "views": 7891,
         "kind": "short",
         "likes": 61,
         "published": "2026-04-01"
@@ -4365,7 +4398,7 @@
         "views": 7395,
         "kind": "short",
         "likes": 28,
-        "published": "2025-10-28"
+        "published": "2025-10-27"
       },
       {
         "id": "zArZjKlR8lI",
@@ -4435,7 +4468,7 @@
         "window": "2026-06-01..2026-08-29",
         "note": "Measured over 90 days. A 28-day window holds too little activity to state a rate — the channel has not posted recently — so a longer period is used.",
         "updated": "2026-09-01",
-        "posts": 52,
+        "posts": 53,
         "posts_source": "derived-from-snapshots"
       }
     },
@@ -4450,7 +4483,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-11-28T23:35:44Z",
+  "generated_at": "2026-11-29T00:06:15Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
