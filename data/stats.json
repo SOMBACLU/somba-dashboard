@@ -4112,7 +4112,7 @@
       "platforms": {
         "instagram": {
           "followers": 804,
-          "following": 284,
+          "following": 285,
           "posts": 573,
           "source": "scrape",
           "last_ok": "2026-11-29"
@@ -4120,8 +4120,8 @@
         "tiktok": {
           "followers": 163,
           "following": 39,
-          "likes": 15400,
-          "videos": 491,
+          "likes": 15000,
+          "videos": 478,
           "mutuals": 18,
           "source": "scrape",
           "last_ok": "2026-11-29"
@@ -4129,7 +4129,7 @@
         "youtube": {
           "followers": 265,
           "videos": 275,
-          "views": 472611,
+          "views": 472714,
           "source": "scrape",
           "last_ok": "2026-11-29"
         },
@@ -4149,29 +4149,29 @@
         "id": "2fyh1Bh0kC0",
         "title": "Student Spotlight",
         "published": "2026-11-29",
-        "views": 22,
+        "views": 32,
         "likes": 0
       },
       {
         "id": "3lwkbB4vz2E",
         "title": "This or That with CLU Students!",
         "published": "2026-11-28",
-        "views": 118,
+        "views": 119,
         "likes": 1
       },
       {
         "id": "k4xbZovsvUU",
         "title": "A Night in the Life of a College Athlete",
         "published": "2026-11-27",
-        "views": 1286,
+        "views": 1287,
         "likes": 7
       },
       {
         "id": "eOnumLS06zA",
         "title": "Couch always comfyyy",
         "published": "2026-11-26",
-        "views": 3136,
-        "likes": 80
+        "views": 3151,
+        "likes": 81
       },
       {
         "id": "yO6WzqCsLwE",
@@ -4226,7 +4226,7 @@
         "id": "vh_ePsnC_Jo",
         "title": "what was his problem??#student #wifedat #fyp #collegelife",
         "published": "2026-11-18",
-        "views": 1972,
+        "views": 1982,
         "likes": 34
       },
       {
@@ -4454,7 +4454,7 @@
         "accounts_engaged": 1490,
         "period_days": 28,
         "source": "sample-for-presentation",
-        "posts": 2,
+        "posts": 15,
         "posts_source": "derived-from-snapshots"
       },
       "youtube": {
@@ -4483,7 +4483,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-11-29T10:31:47Z",
+  "generated_at": "2026-11-29T19:11:09Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
