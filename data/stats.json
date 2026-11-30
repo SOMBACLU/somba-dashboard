@@ -4139,38 +4139,72 @@
           "last_ok": "2026-11-29"
         }
       }
+    },
+    {
+      "date": "2026-11-30",
+      "platforms": {
+        "instagram": {
+          "followers": 804,
+          "following": 285,
+          "posts": 573,
+          "last_ok": "2026-11-29",
+          "source": "carried",
+          "carried_from": "2026-11-29"
+        },
+        "tiktok": {
+          "followers": 163,
+          "following": 39,
+          "likes": 15400,
+          "videos": 491,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-11-30"
+        },
+        "youtube": {
+          "followers": 265,
+          "videos": 275,
+          "views": 472714,
+          "source": "scrape",
+          "last_ok": "2026-11-30"
+        },
+        "linkedin": {
+          "followers": 13,
+          "source": "scrape",
+          "last_ok": "2026-11-30"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-11-29",
+    "fetched": "2026-11-30",
     "source": "youtube-rss",
     "videos": [
       {
         "id": "2fyh1Bh0kC0",
         "title": "Student Spotlight",
         "published": "2026-11-29",
-        "views": 32,
-        "likes": 0
+        "views": 42,
+        "likes": 1
       },
       {
         "id": "3lwkbB4vz2E",
         "title": "This or That with CLU Students!",
         "published": "2026-11-28",
-        "views": 121,
+        "views": 122,
         "likes": 1
       },
       {
         "id": "k4xbZovsvUU",
         "title": "A Night in the Life of a College Athlete",
         "published": "2026-11-27",
-        "views": 1287,
+        "views": 1286,
         "likes": 7
       },
       {
         "id": "eOnumLS06zA",
         "title": "Couch always comfyyy",
         "published": "2026-11-26",
-        "views": 3152,
+        "views": 3154,
         "likes": 81
       },
       {
@@ -4316,7 +4350,7 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-11-29",
+    "fetched": "2026-11-30",
     "source": "youtube-innertube",
     "total_scanned": 274,
     "videos": [
@@ -4334,7 +4368,7 @@
         "views": 26031,
         "kind": "short",
         "likes": 90,
-        "published": "2025-11-01"
+        "published": "2025-11-02"
       },
       {
         "id": "CS6dNGU9Evc",
@@ -4347,7 +4381,7 @@
       {
         "id": "4-lk-xDXf_A",
         "title": "Friggin packet yo #frigginpacketyo",
-        "views": 23367,
+        "views": 23370,
         "kind": "short",
         "likes": 445,
         "published": "2025-03-23"
@@ -4358,7 +4392,7 @@
         "views": 22780,
         "kind": "short",
         "likes": 71,
-        "published": "2026-03-31"
+        "published": "2026-04-01"
       },
       {
         "id": "-iPsWtoqSjQ",
@@ -4382,12 +4416,12 @@
         "views": 10153,
         "kind": "short",
         "likes": 199,
-        "published": "2025-03-19"
+        "published": "2025-03-20"
       },
       {
         "id": "8eKBn5whDy8",
         "title": "Mannequin challenge #2016 #mannequinchallenge #FBLA #ytshorts #fyp",
-        "views": 7891,
+        "views": 7896,
         "kind": "short",
         "likes": 61,
         "published": "2026-04-01"
@@ -4398,7 +4432,7 @@
         "views": 7395,
         "kind": "short",
         "likes": 28,
-        "published": "2025-10-27"
+        "published": "2025-10-28"
       },
       {
         "id": "zArZjKlR8lI",
@@ -4441,7 +4475,7 @@
         },
         "period_days": 30,
         "source": "instagram-insights-manual",
-        "posts": 22,
+        "posts": 23,
         "posts_source": "derived-from-snapshots"
       },
       "tiktok": {
@@ -4468,7 +4502,7 @@
         "window": "2026-06-01..2026-08-29",
         "note": "Measured over 90 days. A 28-day window holds too little activity to state a rate — the channel has not posted recently — so a longer period is used.",
         "updated": "2026-09-01",
-        "posts": 53,
+        "posts": 54,
         "posts_source": "derived-from-snapshots"
       }
     },
@@ -4483,7 +4517,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-11-29T21:12:49Z",
+  "generated_at": "2026-11-30T01:57:57Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
