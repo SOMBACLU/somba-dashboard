@@ -4215,14 +4215,14 @@
         "id": "4ubKu0uBpXg",
         "title": "POV: Trying to lock in during Christmas",
         "published": "2026-12-01",
-        "views": 307,
-        "likes": 13
+        "views": 324,
+        "likes": 14
       },
       {
         "id": "ljr18z5PGls",
         "title": "Stop using AI to churn out generic slop.",
         "published": "2026-11-30",
-        "views": 283,
+        "views": 287,
         "likes": 2
       },
       {
@@ -4549,7 +4549,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-01T06:53:44Z",
+  "generated_at": "2026-12-01T07:29:28Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
