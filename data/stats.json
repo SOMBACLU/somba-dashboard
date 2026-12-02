@@ -4212,7 +4212,7 @@
         "instagram": {
           "followers": 802,
           "following": 284,
-          "posts": 574,
+          "posts": 575,
           "source": "scrape",
           "last_ok": "2026-12-02"
         },
@@ -4227,7 +4227,7 @@
         },
         "youtube": {
           "followers": 265,
-          "videos": 277,
+          "videos": 278,
           "views": 474320,
           "source": "scrape",
           "last_ok": "2026-12-02"
@@ -4245,10 +4245,17 @@
     "source": "youtube-rss",
     "videos": [
       {
+        "id": "sCC4CrpccpE",
+        "title": "Brazzos Pizza Hero Story",
+        "published": "2026-12-02",
+        "views": 21,
+        "likes": 0
+      },
+      {
         "id": "4ubKu0uBpXg",
         "title": "POV: Trying to lock in during Christmas",
         "published": "2026-12-01",
-        "views": 1187,
+        "views": 1189,
         "likes": 23
       },
       {
@@ -4341,13 +4348,6 @@
         "published": "2026-11-18",
         "views": 1987,
         "likes": 34
-      },
-      {
-        "id": "QzwMFoLG444",
-        "title": "Sending thoughts and prayers to all the Bio majors out there 🙏  #GuessThatMajor #CalLutheran",
-        "published": "2026-11-18",
-        "views": 64,
-        "likes": 1
       }
     ]
   },
@@ -4582,7 +4582,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-02T02:28:41Z",
+  "generated_at": "2026-12-02T03:07:24Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
