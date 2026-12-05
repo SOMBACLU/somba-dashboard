@@ -4304,10 +4304,43 @@
           "last_ok": "2026-12-04"
         }
       }
+    },
+    {
+      "date": "2026-12-05",
+      "platforms": {
+        "instagram": {
+          "followers": 806,
+          "following": 285,
+          "posts": 577,
+          "source": "scrape",
+          "last_ok": "2026-12-05"
+        },
+        "tiktok": {
+          "followers": 163,
+          "following": 39,
+          "likes": 15000,
+          "videos": 478,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-05"
+        },
+        "youtube": {
+          "followers": 266,
+          "videos": 279,
+          "views": 475545,
+          "source": "scrape",
+          "last_ok": "2026-12-05"
+        },
+        "linkedin": {
+          "followers": 14,
+          "source": "scrape",
+          "last_ok": "2026-12-05"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-05",
     "source": "youtube-rss",
     "videos": [
       {
@@ -4481,7 +4514,7 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-05",
     "source": "youtube-innertube",
     "total_scanned": 279,
     "videos": [
@@ -4512,7 +4545,7 @@
       {
         "id": "4-lk-xDXf_A",
         "title": "Friggin packet yo #frigginpacketyo",
-        "views": 23376,
+        "views": 23381,
         "kind": "short",
         "likes": 445,
         "published": "2025-03-23"
@@ -4552,7 +4585,7 @@
       {
         "id": "8eKBn5whDy8",
         "title": "Mannequin challenge #2016 #mannequinchallenge #FBLA #ytshorts #fyp",
-        "views": 7908,
+        "views": 7914,
         "kind": "short",
         "likes": 61,
         "published": "2026-04-01"
@@ -4606,7 +4639,7 @@
         },
         "period_days": 30,
         "source": "instagram-insights-manual",
-        "posts": 25,
+        "posts": 24,
         "posts_source": "derived-from-snapshots"
       },
       "tiktok": {
@@ -4619,7 +4652,7 @@
         "accounts_engaged": 1490,
         "period_days": 28,
         "source": "sample-for-presentation",
-        "posts": 11,
+        "posts": 10,
         "posts_source": "derived-from-snapshots"
       },
       "youtube": {
@@ -4633,7 +4666,7 @@
         "window": "2026-06-01..2026-08-29",
         "note": "Measured over 90 days. A 28-day window holds too little activity to state a rate — the channel has not posted recently — so a longer period is used.",
         "updated": "2026-09-01",
-        "posts": 57,
+        "posts": 58,
         "posts_source": "derived-from-snapshots"
       }
     },
@@ -4648,7 +4681,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-04T23:43:51Z",
+  "generated_at": "2026-12-05T00:14:19Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
