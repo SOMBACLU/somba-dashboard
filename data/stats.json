@@ -4311,7 +4311,7 @@
         "instagram": {
           "followers": 806,
           "following": 285,
-          "posts": 577,
+          "posts": 578,
           "source": "scrape",
           "last_ok": "2026-12-05"
         },
@@ -4326,8 +4326,8 @@
         },
         "youtube": {
           "followers": 266,
-          "videos": 279,
-          "views": 475545,
+          "videos": 280,
+          "views": 475560,
           "source": "scrape",
           "last_ok": "2026-12-05"
         },
@@ -4344,6 +4344,13 @@
     "source": "youtube-rss",
     "videos": [
       {
+        "id": "_saSlz6Tgoo",
+        "title": "POV: getting ready to put on a performance of the decade at thanksgiving dinner",
+        "published": "2026-12-05",
+        "views": 158,
+        "likes": 3
+      },
+      {
         "id": "xQLjE7VRvPo",
         "title": "Today's Job Search",
         "published": "2026-12-03",
@@ -4354,7 +4361,7 @@
         "id": "sCC4CrpccpE",
         "title": "Brazzos Pizza Hero Story",
         "published": "2026-12-02",
-        "views": 1032,
+        "views": 1031,
         "likes": 10
       },
       {
@@ -4439,13 +4446,6 @@
         "title": "Welcome to California Lutheran University Athletics #CalLutheran #sports #stadium #field",
         "published": "2026-11-19",
         "views": 103,
-        "likes": 0
-      },
-      {
-        "id": "AQAREH0cwbE",
-        "title": "college with them 💜💛 #callutheran #college #trend #explorepage",
-        "published": "2026-11-18",
-        "views": 6,
         "likes": 0
       }
     ]
@@ -4681,7 +4681,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-05T02:58:32Z",
+  "generated_at": "2026-12-05T03:28:39Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
