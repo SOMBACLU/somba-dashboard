@@ -4337,10 +4337,43 @@
           "last_ok": "2026-12-05"
         }
       }
+    },
+    {
+      "date": "2026-12-06",
+      "platforms": {
+        "instagram": {
+          "followers": 806,
+          "following": 285,
+          "posts": 578,
+          "source": "scrape",
+          "last_ok": "2026-12-06"
+        },
+        "tiktok": {
+          "followers": 163,
+          "following": 39,
+          "likes": 15000,
+          "videos": 478,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-06"
+        },
+        "youtube": {
+          "followers": 266,
+          "videos": 280,
+          "views": 476735,
+          "source": "scrape",
+          "last_ok": "2026-12-06"
+        },
+        "linkedin": {
+          "followers": 14,
+          "source": "scrape",
+          "last_ok": "2026-12-06"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "source": "youtube-rss",
     "videos": [
       {
@@ -4514,9 +4547,9 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "source": "youtube-innertube",
-    "total_scanned": 279,
+    "total_scanned": 280,
     "videos": [
       {
         "id": "NoQCO_MRzNY",
@@ -4545,7 +4578,7 @@
       {
         "id": "4-lk-xDXf_A",
         "title": "Friggin packet yo #frigginpacketyo",
-        "views": 23381,
+        "views": 23391,
         "kind": "short",
         "likes": 445,
         "published": "2025-03-23"
@@ -4666,7 +4699,7 @@
         "window": "2026-06-01..2026-08-29",
         "note": "Measured over 90 days. A 28-day window holds too little activity to state a rate — the channel has not posted recently — so a longer period is used.",
         "updated": "2026-09-01",
-        "posts": 58,
+        "posts": 59,
         "posts_source": "derived-from-snapshots"
       }
     },
@@ -4681,7 +4714,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-05T21:46:09Z",
+  "generated_at": "2026-12-06T00:21:17Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
