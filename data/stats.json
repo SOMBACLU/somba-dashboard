@@ -4377,7 +4377,7 @@
         "instagram": {
           "followers": 806,
           "following": 285,
-          "posts": 579,
+          "posts": 580,
           "source": "scrape",
           "last_ok": "2026-12-07"
         },
@@ -4392,7 +4392,7 @@
         },
         "youtube": {
           "followers": 266,
-          "videos": 281,
+          "videos": 282,
           "views": 477030,
           "source": "scrape",
           "last_ok": "2026-12-07"
@@ -4410,31 +4410,38 @@
     "source": "youtube-rss",
     "videos": [
       {
+        "id": "KbYmPs9zNpA",
+        "title": "POV: Student Athletes are late to practice",
+        "published": "2026-12-07",
+        "views": 1070,
+        "likes": 5
+      },
+      {
         "id": "mWjih8MYECE",
         "title": "Come with us to Allegro Pizza!",
         "published": "2026-12-06",
-        "views": 2,
+        "views": 3,
         "likes": 0
       },
       {
         "id": "_saSlz6Tgoo",
         "title": "POV: getting ready to put on a performance of the decade at thanksgiving dinner",
         "published": "2026-12-05",
-        "views": 1452,
+        "views": 1463,
         "likes": 21
       },
       {
         "id": "xQLjE7VRvPo",
         "title": "Today's Job Search",
         "published": "2026-12-03",
-        "views": 6,
+        "views": 10,
         "likes": 0
       },
       {
         "id": "sCC4CrpccpE",
         "title": "Brazzos Pizza Hero Story",
         "published": "2026-12-02",
-        "views": 1031,
+        "views": 1032,
         "likes": 10
       },
       {
@@ -4506,13 +4513,6 @@
         "published": "2026-11-20",
         "views": 39,
         "likes": 0
-      },
-      {
-        "id": "Mgg1qf2wpoI",
-        "title": "Finals Lock In:  Gotta lock in for finals week😭#finalweek #clu #retable",
-        "published": "2026-11-19",
-        "views": 1264,
-        "likes": 15
       }
     ]
   },
@@ -4718,7 +4718,7 @@
         "accounts_engaged": 1490,
         "period_days": 28,
         "source": "sample-for-presentation",
-        "posts": 23,
+        "posts": 10,
         "posts_source": "derived-from-snapshots"
       },
       "youtube": {
@@ -4747,7 +4747,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-07T02:18:27Z",
+  "generated_at": "2026-12-07T07:53:58Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
