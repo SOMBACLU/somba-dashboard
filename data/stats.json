@@ -4370,10 +4370,43 @@
           "last_ok": "2026-12-06"
         }
       }
+    },
+    {
+      "date": "2026-12-07",
+      "platforms": {
+        "instagram": {
+          "followers": 806,
+          "following": 285,
+          "posts": 579,
+          "source": "scrape",
+          "last_ok": "2026-12-07"
+        },
+        "tiktok": {
+          "followers": 163,
+          "following": 39,
+          "likes": 15000,
+          "videos": 478,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-07"
+        },
+        "youtube": {
+          "followers": 266,
+          "videos": 281,
+          "views": 477030,
+          "source": "scrape",
+          "last_ok": "2026-12-07"
+        },
+        "linkedin": {
+          "followers": 14,
+          "source": "scrape",
+          "last_ok": "2026-12-07"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-06",
+    "fetched": "2026-12-07",
     "source": "youtube-rss",
     "videos": [
       {
@@ -4387,8 +4420,8 @@
         "id": "_saSlz6Tgoo",
         "title": "POV: getting ready to put on a performance of the decade at thanksgiving dinner",
         "published": "2026-12-05",
-        "views": 1427,
-        "likes": 18
+        "views": 1446,
+        "likes": 20
       },
       {
         "id": "xQLjE7VRvPo",
@@ -4547,9 +4580,9 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-06",
+    "fetched": "2026-12-07",
     "source": "youtube-innertube",
-    "total_scanned": 280,
+    "total_scanned": 281,
     "videos": [
       {
         "id": "NoQCO_MRzNY",
@@ -4578,7 +4611,7 @@
       {
         "id": "4-lk-xDXf_A",
         "title": "Friggin packet yo #frigginpacketyo",
-        "views": 23391,
+        "views": 23394,
         "kind": "short",
         "likes": 445,
         "published": "2025-03-23"
@@ -4618,7 +4651,7 @@
       {
         "id": "8eKBn5whDy8",
         "title": "Mannequin challenge #2016 #mannequinchallenge #FBLA #ytshorts #fyp",
-        "views": 7914,
+        "views": 7920,
         "kind": "short",
         "likes": 61,
         "published": "2026-04-01"
@@ -4699,7 +4732,7 @@
         "window": "2026-06-01..2026-08-29",
         "note": "Measured over 90 days. A 28-day window holds too little activity to state a rate — the channel has not posted recently — so a longer period is used.",
         "updated": "2026-09-01",
-        "posts": 59,
+        "posts": 60,
         "posts_source": "derived-from-snapshots"
       }
     },
@@ -4714,7 +4747,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-06T21:14:32Z",
+  "generated_at": "2026-12-07T01:18:16Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
