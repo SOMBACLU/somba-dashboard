@@ -4410,15 +4410,15 @@
         "instagram": {
           "followers": 806,
           "following": 285,
-          "posts": 580,
+          "posts": 581,
           "source": "scrape",
           "last_ok": "2026-12-08"
         },
         "tiktok": {
           "followers": 163,
           "following": 39,
-          "likes": 15400,
-          "videos": 491,
+          "likes": 15000,
+          "videos": 478,
           "mutuals": 18,
           "source": "scrape",
           "last_ok": "2026-12-08"
@@ -4446,35 +4446,35 @@
         "id": "KbYmPs9zNpA",
         "title": "POV: Student Athletes are late to practice",
         "published": "2026-12-07",
-        "views": 1144,
+        "views": 1198,
         "likes": 6
       },
       {
         "id": "mWjih8MYECE",
         "title": "Come with us to Allegro Pizza!",
         "published": "2026-12-06",
-        "views": 4,
+        "views": 5,
         "likes": 0
       },
       {
         "id": "_saSlz6Tgoo",
         "title": "POV: getting ready to put on a performance of the decade at thanksgiving dinner",
         "published": "2026-12-05",
-        "views": 1517,
-        "likes": 23
+        "views": 1512,
+        "likes": 22
       },
       {
         "id": "xQLjE7VRvPo",
         "title": "Today's Job Search",
         "published": "2026-12-03",
-        "views": 11,
+        "views": 12,
         "likes": 0
       },
       {
         "id": "sCC4CrpccpE",
         "title": "Brazzos Pizza Hero Story",
         "published": "2026-12-02",
-        "views": 1034,
+        "views": 1035,
         "likes": 10
       },
       {
@@ -4751,7 +4751,7 @@
         "accounts_engaged": 1490,
         "period_days": 28,
         "source": "sample-for-presentation",
-        "posts": 9,
+        "posts": 22,
         "posts_source": "derived-from-snapshots"
       },
       "youtube": {
@@ -4780,7 +4780,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-08T13:20:44Z",
+  "generated_at": "2026-12-08T14:00:52Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
