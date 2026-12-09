@@ -4443,7 +4443,7 @@
         "instagram": {
           "followers": 807,
           "following": 285,
-          "posts": 581,
+          "posts": 582,
           "source": "scrape",
           "last_ok": "2026-12-09"
         },
@@ -4458,8 +4458,8 @@
         },
         "youtube": {
           "followers": 266,
-          "videos": 280,
-          "views": 478099,
+          "videos": 281,
+          "views": 478273,
           "source": "scrape",
           "last_ok": "2026-12-09"
         },
@@ -4476,31 +4476,38 @@
     "source": "youtube-rss",
     "videos": [
       {
+        "id": "ziyYbKOYDls",
+        "title": "Get to know THE AUX!",
+        "published": "2026-12-09",
+        "views": 3,
+        "likes": 0
+      },
+      {
         "id": "KbYmPs9zNpA",
         "title": "POV: Student Athletes are late to practice",
         "published": "2026-12-07",
-        "views": 1202,
+        "views": 1203,
         "likes": 6
       },
       {
         "id": "mWjih8MYECE",
         "title": "Come with us to Allegro Pizza!",
         "published": "2026-12-06",
-        "views": 5,
+        "views": 6,
         "likes": 0
       },
       {
         "id": "_saSlz6Tgoo",
         "title": "POV: getting ready to put on a performance of the decade at thanksgiving dinner",
         "published": "2026-12-05",
-        "views": 1608,
+        "views": 1637,
         "likes": 23
       },
       {
         "id": "xQLjE7VRvPo",
         "title": "Today's Job Search",
         "published": "2026-12-03",
-        "views": 12,
+        "views": 13,
         "likes": 0
       },
       {
@@ -4514,7 +4521,7 @@
         "id": "4ubKu0uBpXg",
         "title": "POV: Trying to lock in during Christmas",
         "published": "2026-12-01",
-        "views": 1204,
+        "views": 1205,
         "likes": 23
       },
       {
@@ -4535,7 +4542,7 @@
         "id": "k4xbZovsvUU",
         "title": "A Night in the Life of a College Athlete",
         "published": "2026-11-27",
-        "views": 1287,
+        "views": 1288,
         "likes": 7
       },
       {
@@ -4556,7 +4563,7 @@
         "id": "HXpPospnhJg",
         "title": "The most important part to any successful SOMBA meeting🍪 #CalLutheran #meeting #chikfila",
         "published": "2026-11-21",
-        "views": 1162,
+        "views": 1163,
         "likes": 5
       },
       {
@@ -4572,13 +4579,6 @@
         "published": "2026-11-19",
         "views": 1264,
         "likes": 15
-      },
-      {
-        "id": "BsY6kUgPHN0",
-        "title": "Welcome to California Lutheran University Athletics #CalLutheran #sports #stadium #field",
-        "published": "2026-11-19",
-        "views": 103,
-        "likes": 0
       }
     ]
   },
@@ -4813,7 +4813,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-09T01:18:24Z",
+  "generated_at": "2026-12-09T04:40:25Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
