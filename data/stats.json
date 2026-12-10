@@ -4469,10 +4469,43 @@
           "last_ok": "2026-12-09"
         }
       }
+    },
+    {
+      "date": "2026-12-10",
+      "platforms": {
+        "instagram": {
+          "followers": 807,
+          "following": 285,
+          "posts": 582,
+          "source": "scrape",
+          "last_ok": "2026-12-10"
+        },
+        "tiktok": {
+          "followers": 163,
+          "following": 39,
+          "likes": 15000,
+          "videos": 478,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-10"
+        },
+        "youtube": {
+          "followers": 266,
+          "videos": 281,
+          "views": 478363,
+          "source": "scrape",
+          "last_ok": "2026-12-10"
+        },
+        "linkedin": {
+          "followers": 14,
+          "source": "scrape",
+          "last_ok": "2026-12-10"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-09",
+    "fetched": "2026-12-10",
     "source": "youtube-rss",
     "videos": [
       {
@@ -4646,105 +4679,105 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-09",
+    "fetched": "2026-12-10",
     "source": "youtube-innertube",
-    "total_scanned": 280,
+    "total_scanned": 281,
     "videos": [
       {
-        "id": "NoQCO_MRzNY",
-        "title": "Thank you sharks for taking my business opportunity #college #business #sharktank",
-        "views": 65912,
+        "id": "KbYmPs9zNpA",
+        "title": "POV: Student Athletes are late to practice",
+        "views": 1203,
         "kind": "short",
-        "likes": 332,
-        "published": "2024-03-31"
+        "likes": 6,
+        "published": "2026-12-06"
       },
       {
-        "id": "4-lk-xDXf_A",
-        "title": "Friggin packet yo #frigginpacketyo",
-        "views": 23405,
-        "kind": "short",
-        "likes": 446,
-        "published": "2025-03-23"
+        "id": "1UhNZtX07Qw",
+        "title": "President Dr. John Nunes Introducing 12 Days of California Lutheran University Holiday Special",
+        "views": 934,
+        "kind": "video",
+        "likes": 6,
+        "published": "2024-12-13"
       },
       {
-        "id": "-iPsWtoqSjQ",
-        "title": "Sigma Boy #sigmaboy",
-        "views": 14533,
-        "kind": "short",
-        "likes": 124,
-        "published": "2025-03-22"
+        "id": "qKHGKSstdLA",
+        "title": "Merry Christmas From California Lutheran University",
+        "views": 346,
+        "kind": "video",
+        "likes": 7,
+        "published": "2024-12-24"
       },
       {
-        "id": "HF8-oqSGewQ",
-        "title": "Spending time with family during Thanksgiving has us like…”We’re sisters!” #college #weresisters",
-        "views": 13769,
-        "kind": "short",
-        "likes": 455,
-        "published": "2023-12-01"
+        "id": "S4rRdMXmk3Q",
+        "title": "DAY 4 - A message from President Nunes",
+        "views": 319,
+        "kind": "video",
+        "likes": 1,
+        "published": "2024-12-16"
       },
       {
-        "id": "fH3i3zeNbqk",
-        "title": "When the Dean is reading brain rot words #brainrot",
-        "views": 10153,
-        "kind": "short",
-        "likes": 199,
-        "published": "2025-03-19"
+        "id": "IkIKuubHKEE",
+        "title": "Thank You from President Nunes #clu #college #thankyou #ytshorts #explore",
+        "views": 191,
+        "kind": "video",
+        "likes": 1,
+        "published": "2025-12-16"
       },
       {
-        "id": "zArZjKlR8lI",
-        "title": "We’re students finals week struggles #college #relatable #shorts #werestudents #weresisters",
-        "views": 7336,
-        "kind": "short",
-        "likes": 231,
-        "published": "2023-12-10"
+        "id": "sf9UYsRt5Os",
+        "title": "A Message from President Nunes #happyholidays #college #clu #ytshorts #explore",
+        "views": 186,
+        "kind": "video",
+        "likes": 0,
+        "published": "2025-12-13"
       },
       {
-        "id": "Gm6BjzZOAoU",
-        "title": "POV: Working with Gen Z #genz #studentworker #toomuchfun #toochill #ytshorts",
-        "views": 5260,
-        "kind": "short",
-        "likes": 44,
-        "published": "2025-09-25"
+        "id": "_KcGwsipJ-8",
+        "title": "Skip Chipotle: THIS is the Thousand Oaks Mexican Spot  You Need",
+        "views": 158,
+        "kind": "video",
+        "likes": 0,
+        "published": "2024-07-10"
       },
       {
-        "id": "0Ic2z5BQm8s",
-        "title": "Students are dedicated at Cal Lu #californialutheran #callu #collegelife",
-        "views": 4659,
+        "id": "ziyYbKOYDls",
+        "title": "Get to know THE AUX!",
+        "views": 81,
         "kind": "short",
-        "likes": 132,
-        "published": "2024-11-10"
+        "likes": 0,
+        "published": "2026-12-08"
       },
       {
-        "id": "pGi7qn6Mo7o",
-        "title": "When Mom Visits College #mom #collegelife #ytshorts",
-        "views": 4483,
-        "kind": "short",
-        "likes": 44,
-        "published": "2025-10-14"
+        "id": "8BodcyEOcQc",
+        "title": "Skip Coldstone: THIS is the Thousand Oaks Ice Cream Spot You Need",
+        "views": 79,
+        "kind": "video",
+        "likes": 2,
+        "published": "2024-08-16"
       },
       {
-        "id": "TqxYOmTqJmU",
-        "title": "Day in the Life of a D3 Swimmer #swimming #college",
-        "views": 3455,
-        "kind": "short",
-        "likes": 130,
-        "published": "2025-01-13"
+        "id": "uA-XRJ_agaY",
+        "title": "Merry Christmas From California Lutheran University Where Dreams Take Flight",
+        "views": 55,
+        "kind": "video",
+        "likes": 0,
+        "published": "2025-12-24"
       },
       {
-        "id": "eOnumLS06zA",
-        "title": "Couch always comfyyy",
-        "views": 3170,
-        "kind": "short",
-        "likes": 81,
-        "published": "2026-11-25"
+        "id": "AQAREH0cwbE",
+        "title": "college with them 💜💛 #callutheran #college #trend #explorepage",
+        "views": 7,
+        "kind": "video",
+        "likes": 0,
+        "published": "2026-11-18"
       },
       {
-        "id": "klyhZAsiY1E",
-        "title": "Missing my bestie for a day #relateable #college #business",
-        "views": 3007,
+        "id": "mWjih8MYECE",
+        "title": "Come with us to Allegro Pizza!",
+        "views": 6,
         "kind": "short",
-        "likes": 105,
-        "published": "2024-03-30"
+        "likes": 0,
+        "published": "2026-12-05"
       }
     ]
   },
@@ -4813,7 +4846,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-09T20:31:34Z",
+  "generated_at": "2026-12-10T00:08:44Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
