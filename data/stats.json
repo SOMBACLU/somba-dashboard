@@ -4549,16 +4549,16 @@
         "tiktok": {
           "followers": 163,
           "following": 39,
-          "likes": 15000,
-          "videos": 478,
+          "likes": 15400,
+          "videos": 491,
           "mutuals": 18,
           "source": "scrape",
           "last_ok": "2026-12-12"
         },
         "youtube": {
-          "followers": 267,
+          "followers": 266,
           "videos": 284,
-          "views": 478617,
+          "views": 479919,
           "source": "scrape",
           "last_ok": "2026-12-12"
         },
@@ -4578,14 +4578,14 @@
         "id": "ywIDoiC_QP8",
         "title": "POV my brain during finals",
         "published": "2026-12-12",
-        "views": 1140,
-        "likes": 34
+        "views": 1287,
+        "likes": 35
       },
       {
         "id": "qt9wB7FSkbQ",
         "title": "Sofia Fernandez Student Spotlight!",
         "published": "2026-12-11",
-        "views": 36,
+        "views": 51,
         "likes": 0
       },
       {
@@ -4613,7 +4613,7 @@
         "id": "mWjih8MYECE",
         "title": "Come with us to Allegro Pizza!",
         "published": "2026-12-06",
-        "views": 7,
+        "views": 8,
         "likes": 0
       },
       {
@@ -4912,7 +4912,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-12T06:21:51Z",
+  "generated_at": "2026-12-12T19:51:29Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
