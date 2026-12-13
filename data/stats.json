@@ -4611,14 +4611,14 @@
         "id": "o8HD-J5qNdo",
         "title": "Come check out the Samuelson Aquatics Center!!",
         "published": "2026-12-13",
-        "views": 283,
-        "likes": 1
+        "views": 364,
+        "likes": 3
       },
       {
         "id": "ywIDoiC_QP8",
         "title": "POV my brain during finals",
         "published": "2026-12-12",
-        "views": 1297,
+        "views": 1299,
         "likes": 35
       },
       {
@@ -4632,21 +4632,21 @@
         "id": "WYke7trDIp4",
         "title": "a night in the life of a college intramural athlete!",
         "published": "2026-12-10",
-        "views": 5,
+        "views": 6,
         "likes": 0
       },
       {
         "id": "ziyYbKOYDls",
         "title": "Get to know THE AUX!",
         "published": "2026-12-09",
-        "views": 86,
+        "views": 87,
         "likes": 0
       },
       {
         "id": "KbYmPs9zNpA",
         "title": "POV: Student Athletes are late to practice",
         "published": "2026-12-07",
-        "views": 1208,
+        "views": 1209,
         "likes": 6
       },
       {
@@ -4945,7 +4945,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-13T07:19:08Z",
+  "generated_at": "2026-12-13T08:40:19Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
