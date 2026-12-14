@@ -4624,7 +4624,7 @@
         "youtube": {
           "followers": 266,
           "videos": 286,
-          "views": 480515,
+          "views": 480534,
           "source": "scrape",
           "last_ok": "2026-12-14"
         },
@@ -4644,21 +4644,21 @@
         "id": "tilaAJA86Qk",
         "title": "Welcome to The Poulson Tennis Center!",
         "published": "2026-12-14",
-        "views": 282,
-        "likes": 3
+        "views": 373,
+        "likes": 5
       },
       {
         "id": "o8HD-J5qNdo",
         "title": "Come check out the Samuelson Aquatics Center!!",
         "published": "2026-12-13",
-        "views": 515,
+        "views": 521,
         "likes": 2
       },
       {
         "id": "ywIDoiC_QP8",
         "title": "POV my brain during finals",
         "published": "2026-12-12",
-        "views": 1305,
+        "views": 1308,
         "likes": 35
       },
       {
@@ -4672,14 +4672,14 @@
         "id": "WYke7trDIp4",
         "title": "a night in the life of a college intramural athlete!",
         "published": "2026-12-10",
-        "views": 7,
+        "views": 8,
         "likes": 0
       },
       {
         "id": "ziyYbKOYDls",
         "title": "Get to know THE AUX!",
         "published": "2026-12-09",
-        "views": 87,
+        "views": 88,
         "likes": 0
       },
       {
@@ -4700,7 +4700,7 @@
         "id": "_saSlz6Tgoo",
         "title": "POV: getting ready to put on a performance of the decade at thanksgiving dinner",
         "published": "2026-12-05",
-        "views": 1647,
+        "views": 1648,
         "likes": 23
       },
       {
@@ -4721,14 +4721,14 @@
         "id": "4ubKu0uBpXg",
         "title": "POV: Trying to lock in during Christmas",
         "published": "2026-12-01",
-        "views": 1208,
+        "views": 1209,
         "likes": 23
       },
       {
         "id": "2fyh1Bh0kC0",
         "title": "Student Spotlight",
         "published": "2026-11-29",
-        "views": 62,
+        "views": 63,
         "likes": 1
       },
       {
@@ -4742,7 +4742,7 @@
         "id": "k4xbZovsvUU",
         "title": "A Night in the Life of a College Athlete",
         "published": "2026-11-27",
-        "views": 1288,
+        "views": 1289,
         "likes": 7
       }
     ]
@@ -4978,7 +4978,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-14T07:05:31Z",
+  "generated_at": "2026-12-14T09:08:36Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
