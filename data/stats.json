@@ -4634,10 +4634,43 @@
           "last_ok": "2026-12-14"
         }
       }
+    },
+    {
+      "date": "2026-12-15",
+      "platforms": {
+        "instagram": {
+          "followers": 806,
+          "following": 285,
+          "posts": 587,
+          "source": "scrape",
+          "last_ok": "2026-12-15"
+        },
+        "tiktok": {
+          "followers": 163,
+          "following": 39,
+          "likes": 15400,
+          "videos": 491,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-15"
+        },
+        "youtube": {
+          "followers": 266,
+          "videos": 286,
+          "views": 481092,
+          "source": "scrape",
+          "last_ok": "2026-12-15"
+        },
+        "linkedin": {
+          "followers": 14,
+          "source": "scrape",
+          "last_ok": "2026-12-15"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-14",
+    "fetched": "2026-12-15",
     "source": "youtube-rss",
     "videos": [
       {
@@ -4651,14 +4684,14 @@
         "id": "o8HD-J5qNdo",
         "title": "Come check out the Samuelson Aquatics Center!!",
         "published": "2026-12-13",
-        "views": 521,
+        "views": 522,
         "likes": 2
       },
       {
         "id": "ywIDoiC_QP8",
         "title": "POV my brain during finals",
         "published": "2026-12-12",
-        "views": 1313,
+        "views": 1320,
         "likes": 35
       },
       {
@@ -4686,7 +4719,7 @@
         "id": "KbYmPs9zNpA",
         "title": "POV: Student Athletes are late to practice",
         "published": "2026-12-07",
-        "views": 1211,
+        "views": 1212,
         "likes": 6
       },
       {
@@ -4811,17 +4844,25 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-14",
+    "fetched": "2026-12-15",
     "source": "youtube-innertube",
-    "total_scanned": 284,
+    "total_scanned": 285,
     "videos": [
       {
         "id": "ywIDoiC_QP8",
         "title": "POV my brain during finals",
-        "views": 1304,
+        "views": 1313,
         "kind": "short",
         "likes": 35,
         "published": "2026-12-11"
+      },
+      {
+        "id": "tilaAJA86Qk",
+        "title": "Welcome to The Poulson Tennis Center!",
+        "views": 1032,
+        "kind": "short",
+        "likes": 8,
+        "published": "2026-12-13"
       },
       {
         "id": "1UhNZtX07Qw",
@@ -4834,7 +4875,7 @@
       {
         "id": "o8HD-J5qNdo",
         "title": "Come check out the Samuelson Aquatics Center!!",
-        "views": 508,
+        "views": 521,
         "kind": "short",
         "likes": 2,
         "published": "2026-12-12"
@@ -4888,14 +4929,6 @@
         "published": "2024-08-16"
       },
       {
-        "id": "qt9wB7FSkbQ",
-        "title": "Sofia Fernandez Student Spotlight!",
-        "views": 62,
-        "kind": "short",
-        "likes": 0,
-        "published": "2026-12-10"
-      },
-      {
         "id": "uA-XRJ_agaY",
         "title": "Merry Christmas From California Lutheran University Where Dreams Take Flight",
         "views": 55,
@@ -4936,7 +4969,7 @@
         },
         "period_days": 30,
         "source": "instagram-insights-manual",
-        "posts": 26,
+        "posts": 25,
         "posts_source": "derived-from-snapshots"
       },
       "tiktok": {
@@ -4978,7 +5011,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-14T23:05:39Z",
+  "generated_at": "2026-12-15T00:07:17Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
