@@ -4667,10 +4667,43 @@
           "last_ok": "2026-12-15"
         }
       }
+    },
+    {
+      "date": "2026-12-16",
+      "platforms": {
+        "instagram": {
+          "followers": 805,
+          "following": 285,
+          "posts": 588,
+          "source": "scrape",
+          "last_ok": "2026-12-16"
+        },
+        "tiktok": {
+          "followers": 163,
+          "following": 39,
+          "likes": 15400,
+          "videos": 491,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-16"
+        },
+        "youtube": {
+          "followers": 266,
+          "videos": 285,
+          "views": 481759,
+          "source": "scrape",
+          "last_ok": "2026-12-16"
+        },
+        "linkedin": {
+          "followers": 14,
+          "source": "scrape",
+          "last_ok": "2026-12-16"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-15",
+    "fetched": "2026-12-16",
     "source": "youtube-rss",
     "videos": [
       {
@@ -4691,7 +4724,7 @@
         "id": "ywIDoiC_QP8",
         "title": "POV my brain during finals",
         "published": "2026-12-12",
-        "views": 1351,
+        "views": 1352,
         "likes": 36
       },
       {
@@ -4844,22 +4877,22 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-15",
+    "fetched": "2026-12-16",
     "source": "youtube-innertube",
     "total_scanned": 285,
     "videos": [
       {
         "id": "ywIDoiC_QP8",
         "title": "POV my brain during finals",
-        "views": 1313,
+        "views": 1351,
         "kind": "short",
-        "likes": 35,
+        "likes": 36,
         "published": "2026-12-11"
       },
       {
         "id": "tilaAJA86Qk",
         "title": "Welcome to The Poulson Tennis Center!",
-        "views": 1032,
+        "views": 1091,
         "kind": "short",
         "likes": 8,
         "published": "2026-12-13"
@@ -4875,7 +4908,7 @@
       {
         "id": "o8HD-J5qNdo",
         "title": "Come check out the Samuelson Aquatics Center!!",
-        "views": 521,
+        "views": 523,
         "kind": "short",
         "likes": 2,
         "published": "2026-12-12"
@@ -5011,7 +5044,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-15T23:39:51Z",
+  "generated_at": "2026-12-16T00:10:38Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
