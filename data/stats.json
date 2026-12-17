@@ -4705,12 +4705,11 @@
       "date": "2026-12-17",
       "platforms": {
         "instagram": {
-          "followers": 805,
-          "following": 285,
-          "posts": 589,
-          "last_ok": "2026-12-16",
-          "source": "carried",
-          "carried_from": "2026-12-16"
+          "followers": 807,
+          "following": 286,
+          "posts": 590,
+          "source": "scrape",
+          "last_ok": "2026-12-17"
         },
         "tiktok": {
           "followers": 163,
@@ -4744,7 +4743,7 @@
         "id": "ZmkoG-KML_g",
         "title": "Asking CLU Athletes What Sport They Play",
         "published": "2026-12-17",
-        "views": 15,
+        "views": 20,
         "likes": 0
       },
       {
@@ -5078,7 +5077,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-17T13:17:05Z",
+  "generated_at": "2026-12-17T16:40:14Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
