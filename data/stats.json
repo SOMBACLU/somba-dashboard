@@ -4766,17 +4766,51 @@
           "last_ok": "2026-12-18"
         }
       }
+    },
+    {
+      "date": "2026-12-19",
+      "platforms": {
+        "instagram": {
+          "followers": 809,
+          "following": 286,
+          "posts": 591,
+          "last_ok": "2026-12-18",
+          "source": "carried",
+          "carried_from": "2026-12-18"
+        },
+        "tiktok": {
+          "followers": 163,
+          "following": 39,
+          "likes": 15400,
+          "videos": 491,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-19"
+        },
+        "youtube": {
+          "followers": 266,
+          "videos": 287,
+          "views": 481909,
+          "source": "scrape",
+          "last_ok": "2026-12-19"
+        },
+        "linkedin": {
+          "followers": 14,
+          "source": "scrape",
+          "last_ok": "2026-12-19"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-19",
     "source": "youtube-rss",
     "videos": [
       {
         "id": "ZmkoG-KML_g",
         "title": "Asking CLU Athletes What Sport They Play",
         "published": "2026-12-17",
-        "views": 60,
+        "views": 61,
         "likes": 1
       },
       {
@@ -4804,7 +4838,7 @@
         "id": "qt9wB7FSkbQ",
         "title": "Sofia Fernandez Student Spotlight!",
         "published": "2026-12-11",
-        "views": 69,
+        "views": 70,
         "likes": 0
       },
       {
@@ -4943,9 +4977,9 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-19",
     "source": "youtube-innertube",
-    "total_scanned": 236,
+    "total_scanned": 286,
     "videos": [
       {
         "id": "1UhNZtX07Qw",
@@ -4954,6 +4988,14 @@
         "kind": "video",
         "likes": 6,
         "published": "2024-12-13"
+      },
+      {
+        "id": "o8HD-J5qNdo",
+        "title": "Come check out the Samuelson Aquatics Center!!",
+        "views": 521,
+        "kind": "short",
+        "likes": 2,
+        "published": "2026-12-13"
       },
       {
         "id": "qKHGKSstdLA",
@@ -5004,6 +5046,14 @@
         "published": "2024-08-16"
       },
       {
+        "id": "ZmkoG-KML_g",
+        "title": "Asking CLU Athletes What Sport They Play",
+        "views": 61,
+        "kind": "short",
+        "likes": 1,
+        "published": "2026-12-17"
+      },
+      {
         "id": "uA-XRJ_agaY",
         "title": "Merry Christmas From California Lutheran University Where Dreams Take Flight",
         "views": 55,
@@ -5020,28 +5070,12 @@
         "published": "2026-11-18"
       },
       {
-        "id": "ZmkoG-KML_g",
-        "title": "Asking CLU Athletes What Sport They Play",
-        "views": 29,
-        "kind": "short",
-        "likes": 0,
-        "published": "2026-12-17"
-      },
-      {
         "id": "tilaAJA86Qk",
         "title": "Welcome to The Poulson Tennis Center!",
         "views": 1099,
         "kind": "short",
         "likes": 8,
         "published": "2026-12-14"
-      },
-      {
-        "id": "o8HD-J5qNdo",
-        "title": "Come check out the Samuelson Aquatics Center!!",
-        "views": 521,
-        "kind": "short",
-        "likes": 2,
-        "published": "2026-12-13"
       }
     ]
   },
@@ -5081,7 +5115,7 @@
         "accounts_engaged": 1490,
         "period_days": 28,
         "source": "sample-for-presentation",
-        "posts": 16,
+        "posts": 2,
         "posts_source": "derived-from-snapshots"
       },
       "youtube": {
@@ -5095,7 +5129,7 @@
         "window": "2026-06-01..2026-08-29",
         "note": "Measured over 90 days. A 28-day window holds too little activity to state a rate — the channel has not posted recently — so a longer period is used.",
         "updated": "2026-09-01",
-        "posts": 61,
+        "posts": 62,
         "posts_source": "derived-from-snapshots"
       }
     },
@@ -5110,7 +5144,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-18T21:33:48Z",
+  "generated_at": "2026-12-19T00:36:02Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
