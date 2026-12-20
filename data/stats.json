@@ -4799,10 +4799,44 @@
           "last_ok": "2026-12-19"
         }
       }
+    },
+    {
+      "date": "2026-12-20",
+      "platforms": {
+        "instagram": {
+          "followers": 810,
+          "following": 286,
+          "posts": 592,
+          "last_ok": "2026-12-19",
+          "source": "carried",
+          "carried_from": "2026-12-19"
+        },
+        "tiktok": {
+          "followers": 163,
+          "following": 39,
+          "likes": 15400,
+          "videos": 491,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-20"
+        },
+        "youtube": {
+          "followers": 266,
+          "videos": 287,
+          "views": 481972,
+          "source": "scrape",
+          "last_ok": "2026-12-20"
+        },
+        "linkedin": {
+          "followers": 14,
+          "source": "scrape",
+          "last_ok": "2026-12-20"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-19",
+    "fetched": "2026-12-20",
     "source": "youtube-rss",
     "videos": [
       {
@@ -4976,7 +5010,7 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-19",
+    "fetched": "2026-12-20",
     "source": "youtube-innertube",
     "total_scanned": 286,
     "videos": [
@@ -5047,7 +5081,7 @@
       {
         "id": "ZmkoG-KML_g",
         "title": "Asking CLU Athletes What Sport They Play",
-        "views": 61,
+        "views": 66,
         "kind": "short",
         "likes": 1,
         "published": "2026-12-17"
@@ -5071,7 +5105,7 @@
       {
         "id": "tilaAJA86Qk",
         "title": "Welcome to The Poulson Tennis Center!",
-        "views": 1099,
+        "views": 1100,
         "kind": "short",
         "likes": 8,
         "published": "2026-12-14"
@@ -5101,7 +5135,7 @@
         },
         "period_days": 30,
         "source": "instagram-insights-manual",
-        "posts": 24,
+        "posts": 25,
         "posts_source": "derived-from-snapshots"
       },
       "tiktok": {
@@ -5114,7 +5148,7 @@
         "accounts_engaged": 1490,
         "period_days": 28,
         "source": "sample-for-presentation",
-        "posts": 2,
+        "posts": 15,
         "posts_source": "derived-from-snapshots"
       },
       "youtube": {
@@ -5143,7 +5177,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-19T22:14:07Z",
+  "generated_at": "2026-12-20T01:06:00Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
