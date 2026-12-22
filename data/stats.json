@@ -4865,10 +4865,44 @@
           "last_ok": "2026-12-21"
         }
       }
+    },
+    {
+      "date": "2026-12-22",
+      "platforms": {
+        "instagram": {
+          "followers": 812,
+          "following": 286,
+          "posts": 594,
+          "last_ok": "2026-12-21",
+          "source": "carried",
+          "carried_from": "2026-12-21"
+        },
+        "tiktok": {
+          "followers": 162,
+          "following": 39,
+          "likes": 15400,
+          "videos": 491,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-22"
+        },
+        "youtube": {
+          "followers": 266,
+          "videos": 287,
+          "views": 482035,
+          "source": "scrape",
+          "last_ok": "2026-12-22"
+        },
+        "linkedin": {
+          "followers": 15,
+          "source": "scrape",
+          "last_ok": "2026-12-22"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-21",
+    "fetched": "2026-12-22",
     "source": "youtube-rss",
     "videos": [
       {
@@ -4889,7 +4923,7 @@
         "id": "o8HD-J5qNdo",
         "title": "Come check out the Samuelson Aquatics Center!!",
         "published": "2026-12-13",
-        "views": 521,
+        "views": 522,
         "likes": 2
       },
       {
@@ -5042,18 +5076,10 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-21",
+    "fetched": "2026-12-22",
     "source": "youtube-innertube",
     "total_scanned": 286,
     "videos": [
-      {
-        "id": "tilaAJA86Qk",
-        "title": "Welcome to The Poulson Tennis Center!",
-        "views": 1100,
-        "kind": "short",
-        "likes": 8,
-        "published": "2026-12-13"
-      },
       {
         "id": "1UhNZtX07Qw",
         "title": "President Dr. John Nunes Introducing 12 Days of California Lutheran University Holiday Special",
@@ -5065,7 +5091,7 @@
       {
         "id": "o8HD-J5qNdo",
         "title": "Come check out the Samuelson Aquatics Center!!",
-        "views": 521,
+        "views": 522,
         "kind": "short",
         "likes": 2,
         "published": "2026-12-12"
@@ -5124,7 +5150,7 @@
         "views": 66,
         "kind": "short",
         "likes": 1,
-        "published": "2026-12-16"
+        "published": "2026-12-17"
       },
       {
         "id": "uA-XRJ_agaY",
@@ -5141,6 +5167,14 @@
         "kind": "video",
         "likes": 0,
         "published": "2026-11-18"
+      },
+      {
+        "id": "tilaAJA86Qk",
+        "title": "Welcome to The Poulson Tennis Center!",
+        "views": 1100,
+        "kind": "short",
+        "likes": 8,
+        "published": "2026-12-14"
       }
     ]
   },
@@ -5180,7 +5214,7 @@
         "accounts_engaged": 1490,
         "period_days": 28,
         "source": "sample-for-presentation",
-        "posts": 14,
+        "posts": 13,
         "posts_source": "derived-from-snapshots"
       },
       "youtube": {
@@ -5209,7 +5243,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-21T18:05:31Z",
+  "generated_at": "2026-12-22T01:31:25Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
