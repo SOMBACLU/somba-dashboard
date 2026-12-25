@@ -4964,6 +4964,40 @@
           "last_ok": "2026-12-24"
         }
       }
+    },
+    {
+      "date": "2026-12-25",
+      "platforms": {
+        "instagram": {
+          "followers": 812,
+          "following": 286,
+          "posts": 596,
+          "last_ok": "2026-12-24",
+          "source": "carried",
+          "carried_from": "2026-12-24"
+        },
+        "tiktok": {
+          "followers": 162,
+          "following": 39,
+          "likes": 15400,
+          "videos": 491,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-25"
+        },
+        "youtube": {
+          "followers": 268,
+          "videos": 289,
+          "views": 483410,
+          "source": "scrape",
+          "last_ok": "2026-12-25"
+        },
+        "linkedin": {
+          "followers": 15,
+          "source": "scrape",
+          "last_ok": "2026-12-25"
+        }
+      }
     }
   ],
   "recent_videos": {
@@ -5141,7 +5175,7 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-24",
+    "fetched": "2026-12-25",
     "source": "youtube-innertube",
     "total_scanned": 288,
     "videos": [
@@ -5194,14 +5228,6 @@
         "published": "2024-07-10"
       },
       {
-        "id": "CXDp3PW0UxE",
-        "title": "Decorating!",
-        "views": 92,
-        "kind": "short",
-        "likes": 0,
-        "published": "2026-12-24"
-      },
-      {
         "id": "8BodcyEOcQc",
         "title": "Skip Coldstone: THIS is the Thousand Oaks Ice Cream Spot You Need",
         "views": 81,
@@ -5212,7 +5238,7 @@
       {
         "id": "ZmkoG-KML_g",
         "title": "Asking CLU Athletes What Sport They Play",
-        "views": 70,
+        "views": 73,
         "kind": "short",
         "likes": 1,
         "published": "2026-12-17"
@@ -5234,12 +5260,20 @@
         "published": "2026-11-18"
       },
       {
-        "id": "tilaAJA86Qk",
-        "title": "Welcome to The Poulson Tennis Center!",
-        "views": 1100,
+        "id": "IGwHo9wANIY",
+        "title": "Come with us to Allegro Pizza!",
+        "views": 3,
+        "kind": "video",
+        "likes": 0,
+        "published": "2026-12-24"
+      },
+      {
+        "id": "CXDp3PW0UxE",
+        "title": "Decorating!",
+        "views": 1223,
         "kind": "short",
-        "likes": 8,
-        "published": "2026-12-14"
+        "likes": 10,
+        "published": "2026-12-24"
       }
     ]
   },
@@ -5266,7 +5300,7 @@
         },
         "period_days": 30,
         "source": "instagram-insights-manual",
-        "posts": 25,
+        "posts": 26,
         "posts_source": "derived-from-snapshots"
       },
       "tiktok": {
@@ -5279,7 +5313,7 @@
         "accounts_engaged": 1490,
         "period_days": 28,
         "source": "sample-for-presentation",
-        "posts": 0,
+        "posts": 13,
         "posts_source": "derived-from-snapshots"
       },
       "youtube": {
@@ -5293,7 +5327,7 @@
         "window": "2026-06-01..2026-08-29",
         "note": "Measured over 90 days. A 28-day window holds too little activity to state a rate — the channel has not posted recently — so a longer period is used.",
         "updated": "2026-09-01",
-        "posts": 60,
+        "posts": 61,
         "posts_source": "derived-from-snapshots"
       }
     },
@@ -5308,7 +5342,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-24T23:03:28Z",
+  "generated_at": "2026-12-25T06:15:03Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
