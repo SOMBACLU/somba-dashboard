@@ -5039,17 +5039,24 @@
     "source": "youtube-rss",
     "videos": [
       {
+        "id": "lTLHsw1d89I",
+        "title": "POV: You're excited for Winter Break",
+        "published": "2026-12-26",
+        "views": 1613,
+        "likes": 9
+      },
+      {
         "id": "dELc2Dd74WU",
         "title": "What's your favourite Christmas Song?",
         "published": "2026-12-25",
-        "views": 1283,
+        "views": 1335,
         "likes": 15
       },
       {
         "id": "CXDp3PW0UxE",
         "title": "Decorating!",
         "published": "2026-12-24",
-        "views": 1238,
+        "views": 1242,
         "likes": 10
       },
       {
@@ -5135,13 +5142,6 @@
         "published": "2026-12-03",
         "views": 17,
         "likes": 0
-      },
-      {
-        "id": "sCC4CrpccpE",
-        "title": "Brazzos Pizza Hero Story",
-        "published": "2026-12-02",
-        "views": 1038,
-        "likes": 10
       }
     ]
   },
@@ -5361,7 +5361,7 @@
         "window": "2026-06-01..2026-08-29",
         "note": "Measured over 90 days. A 28-day window holds too little activity to state a rate — the channel has not posted recently — so a longer period is used.",
         "updated": "2026-09-01",
-        "posts": 61,
+        "posts": 62,
         "posts_source": "derived-from-snapshots"
       }
     },
@@ -5376,7 +5376,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-26T06:02:53Z",
+  "generated_at": "2026-12-26T13:16:53Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
