@@ -5054,7 +5054,7 @@
         "youtube": {
           "followers": 271,
           "videos": 292,
-          "views": 483482,
+          "views": 486608,
           "source": "scrape",
           "last_ok": "2026-12-27"
         },
@@ -5071,24 +5071,31 @@
     "source": "youtube-rss",
     "videos": [
       {
+        "id": "2NrKUhcTDkw",
+        "title": "The W.R.A.C",
+        "published": "2026-12-27",
+        "views": 47,
+        "likes": 1
+      },
+      {
         "id": "lTLHsw1d89I",
         "title": "POV: You're excited for Winter Break",
         "published": "2026-12-26",
-        "views": 1721,
+        "views": 1762,
         "likes": 8
       },
       {
         "id": "dELc2Dd74WU",
         "title": "What's your favourite Christmas Song?",
         "published": "2026-12-25",
-        "views": 1365,
+        "views": 1379,
         "likes": 16
       },
       {
         "id": "CXDp3PW0UxE",
         "title": "Decorating!",
         "published": "2026-12-24",
-        "views": 1247,
+        "views": 1256,
         "likes": 12
       },
       {
@@ -5167,13 +5174,6 @@
         "published": "2026-12-05",
         "views": 1650,
         "likes": 23
-      },
-      {
-        "id": "xQLjE7VRvPo",
-        "title": "Today's Job Search",
-        "published": "2026-12-03",
-        "views": 17,
-        "likes": 0
       }
     ]
   },
@@ -5408,7 +5408,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-27T04:49:59Z",
+  "generated_at": "2026-12-27T08:56:05Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
