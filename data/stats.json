@@ -5031,10 +5031,43 @@
           "last_ok": "2026-12-26"
         }
       }
+    },
+    {
+      "date": "2026-12-27",
+      "platforms": {
+        "instagram": {
+          "followers": 811,
+          "following": 286,
+          "posts": 597,
+          "source": "scrape",
+          "last_ok": "2026-12-27"
+        },
+        "tiktok": {
+          "followers": 162,
+          "following": 39,
+          "likes": 15400,
+          "videos": 491,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-27"
+        },
+        "youtube": {
+          "followers": 271,
+          "videos": 291,
+          "views": 483482,
+          "source": "scrape",
+          "last_ok": "2026-12-27"
+        },
+        "linkedin": {
+          "followers": 15,
+          "source": "scrape",
+          "last_ok": "2026-12-27"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-26",
+    "fetched": "2026-12-27",
     "source": "youtube-rss",
     "videos": [
       {
@@ -5048,7 +5081,7 @@
         "id": "dELc2Dd74WU",
         "title": "What's your favourite Christmas Song?",
         "published": "2026-12-25",
-        "views": 1352,
+        "views": 1365,
         "likes": 16
       },
       {
@@ -5208,10 +5241,26 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-26",
+    "fetched": "2026-12-27",
     "source": "youtube-innertube",
-    "total_scanned": 289,
+    "total_scanned": 290,
     "videos": [
+      {
+        "id": "lTLHsw1d89I",
+        "title": "POV: You're excited for Winter Break",
+        "views": 1721,
+        "kind": "short",
+        "likes": 8,
+        "published": "2026-12-25"
+      },
+      {
+        "id": "dELc2Dd74WU",
+        "title": "What's your favourite Christmas Song?",
+        "views": 1365,
+        "kind": "short",
+        "likes": 16,
+        "published": "2026-12-25"
+      },
       {
         "id": "1UhNZtX07Qw",
         "title": "President Dr. John Nunes Introducing 12 Days of California Lutheran University Holiday Special",
@@ -5290,23 +5339,7 @@
         "views": 3,
         "kind": "video",
         "likes": 0,
-        "published": "2026-12-24"
-      },
-      {
-        "id": "dELc2Dd74WU",
-        "title": "What's your favourite Christmas Song?",
-        "views": 1283,
-        "kind": "short",
-        "likes": 15,
-        "published": "2026-12-25"
-      },
-      {
-        "id": "CXDp3PW0UxE",
-        "title": "Decorating!",
-        "views": 1238,
-        "kind": "short",
-        "likes": 10,
-        "published": "2026-12-24"
+        "published": "2026-12-23"
       }
     ]
   },
@@ -5360,7 +5393,7 @@
         "window": "2026-06-01..2026-08-29",
         "note": "Measured over 90 days. A 28-day window holds too little activity to state a rate — the channel has not posted recently — so a longer period is used.",
         "updated": "2026-09-01",
-        "posts": 62,
+        "posts": 63,
         "posts_source": "derived-from-snapshots"
       }
     },
@@ -5375,7 +5408,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-26T23:30:39Z",
+  "generated_at": "2026-12-27T00:01:23Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
