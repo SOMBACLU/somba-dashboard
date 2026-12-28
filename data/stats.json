@@ -5086,8 +5086,8 @@
         },
         "youtube": {
           "followers": 272,
-          "videos": 292,
-          "views": 486677,
+          "videos": 293,
+          "views": 486852,
           "source": "scrape",
           "last_ok": "2026-12-28"
         },
@@ -5104,31 +5104,38 @@
     "source": "youtube-rss",
     "videos": [
       {
+        "id": "EnE1QWpEzkQ",
+        "title": "The Gathering Place (Crawfords Social)!",
+        "published": "2026-12-28",
+        "views": 94,
+        "likes": 0
+      },
+      {
         "id": "2NrKUhcTDkw",
         "title": "The W.R.A.C",
         "published": "2026-12-27",
-        "views": 63,
+        "views": 65,
         "likes": 1
       },
       {
         "id": "lTLHsw1d89I",
         "title": "POV: You're excited for Winter Break",
         "published": "2026-12-26",
-        "views": 1818,
+        "views": 1849,
         "likes": 9
       },
       {
         "id": "dELc2Dd74WU",
         "title": "What's your favourite Christmas Song?",
         "published": "2026-12-25",
-        "views": 1417,
+        "views": 1437,
         "likes": 16
       },
       {
         "id": "CXDp3PW0UxE",
         "title": "Decorating!",
         "published": "2026-12-24",
-        "views": 1272,
+        "views": 1274,
         "likes": 12
       },
       {
@@ -5200,13 +5207,6 @@
         "published": "2026-12-06",
         "views": 13,
         "likes": 0
-      },
-      {
-        "id": "_saSlz6Tgoo",
-        "title": "POV: getting ready to put on a performance of the decade at thanksgiving dinner",
-        "published": "2026-12-05",
-        "views": 1650,
-        "likes": 23
       }
     ]
   },
@@ -5441,7 +5441,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-28T02:12:03Z",
+  "generated_at": "2026-12-28T09:53:30Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
