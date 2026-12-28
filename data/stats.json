@@ -5064,10 +5064,43 @@
           "last_ok": "2026-12-27"
         }
       }
+    },
+    {
+      "date": "2026-12-28",
+      "platforms": {
+        "instagram": {
+          "followers": 811,
+          "following": 286,
+          "posts": 597,
+          "source": "scrape",
+          "last_ok": "2026-12-28"
+        },
+        "tiktok": {
+          "followers": 162,
+          "following": 39,
+          "likes": 15400,
+          "videos": 491,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-28"
+        },
+        "youtube": {
+          "followers": 272,
+          "videos": 292,
+          "views": 486677,
+          "source": "scrape",
+          "last_ok": "2026-12-28"
+        },
+        "linkedin": {
+          "followers": 15,
+          "source": "scrape",
+          "last_ok": "2026-12-28"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-27",
+    "fetched": "2026-12-28",
     "source": "youtube-rss",
     "videos": [
       {
@@ -5241,24 +5274,16 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-27",
+    "fetched": "2026-12-28",
     "source": "youtube-innertube",
-    "total_scanned": 290,
+    "total_scanned": 291,
     "videos": [
       {
         "id": "lTLHsw1d89I",
         "title": "POV: You're excited for Winter Break",
-        "views": 1721,
+        "views": 1818,
         "kind": "short",
-        "likes": 8,
-        "published": "2026-12-25"
-      },
-      {
-        "id": "dELc2Dd74WU",
-        "title": "What's your favourite Christmas Song?",
-        "views": 1365,
-        "kind": "short",
-        "likes": 16,
+        "likes": 9,
         "published": "2026-12-25"
       },
       {
@@ -5318,6 +5343,14 @@
         "published": "2024-08-16"
       },
       {
+        "id": "2NrKUhcTDkw",
+        "title": "The W.R.A.C",
+        "views": 60,
+        "kind": "short",
+        "likes": 1,
+        "published": "2026-12-26"
+      },
+      {
         "id": "uA-XRJ_agaY",
         "title": "Merry Christmas From California Lutheran University Where Dreams Take Flight",
         "views": 57,
@@ -5366,7 +5399,7 @@
         },
         "period_days": 30,
         "source": "instagram-insights-manual",
-        "posts": 25,
+        "posts": 26,
         "posts_source": "derived-from-snapshots"
       },
       "tiktok": {
@@ -5393,7 +5426,7 @@
         "window": "2026-06-01..2026-08-29",
         "note": "Measured over 90 days. A 28-day window holds too little activity to state a rate — the channel has not posted recently — so a longer period is used.",
         "updated": "2026-09-01",
-        "posts": 63,
+        "posts": 64,
         "posts_source": "derived-from-snapshots"
       }
     },
@@ -5408,7 +5441,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-27T23:37:45Z",
+  "generated_at": "2026-12-28T00:08:19Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
