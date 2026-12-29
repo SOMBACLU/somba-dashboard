@@ -5147,7 +5147,7 @@
         "id": "EnE1QWpEzkQ",
         "title": "The Gathering Place (Crawfords Social)!",
         "published": "2026-12-28",
-        "views": 107,
+        "views": 108,
         "likes": 0
       },
       {
@@ -5161,14 +5161,14 @@
         "id": "lTLHsw1d89I",
         "title": "POV: You're excited for Winter Break",
         "published": "2026-12-26",
-        "views": 1912,
+        "views": 1918,
         "likes": 9
       },
       {
         "id": "dELc2Dd74WU",
         "title": "What's your favourite Christmas Song?",
         "published": "2026-12-25",
-        "views": 1499,
+        "views": 1502,
         "likes": 16
       },
       {
@@ -5474,7 +5474,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-29T18:39:36Z",
+  "generated_at": "2026-12-29T19:14:28Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
