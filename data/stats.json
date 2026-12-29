@@ -5120,7 +5120,7 @@
         "youtube": {
           "followers": 272,
           "videos": 294,
-          "views": 487100,
+          "views": 487016,
           "source": "scrape",
           "last_ok": "2026-12-29"
         },
@@ -5137,10 +5137,17 @@
     "source": "youtube-rss",
     "videos": [
       {
+        "id": "EpwZiMsQ0PQ",
+        "title": "POV: Athletes over break",
+        "published": "2026-12-29",
+        "views": 393,
+        "likes": 8
+      },
+      {
         "id": "EnE1QWpEzkQ",
         "title": "The Gathering Place (Crawfords Social)!",
         "published": "2026-12-28",
-        "views": 96,
+        "views": 97,
         "likes": 0
       },
       {
@@ -5154,14 +5161,14 @@
         "id": "lTLHsw1d89I",
         "title": "POV: You're excited for Winter Break",
         "published": "2026-12-26",
-        "views": 1890,
+        "views": 1899,
         "likes": 9
       },
       {
         "id": "dELc2Dd74WU",
         "title": "What's your favourite Christmas Song?",
         "published": "2026-12-25",
-        "views": 1475,
+        "views": 1479,
         "likes": 16
       },
       {
@@ -5175,7 +5182,7 @@
         "id": "IGwHo9wANIY",
         "title": "Come with us to Allegro Pizza!",
         "published": "2026-12-24",
-        "views": 3,
+        "views": 4,
         "likes": 0
       },
       {
@@ -5233,13 +5240,6 @@
         "published": "2026-12-07",
         "views": 1220,
         "likes": 6
-      },
-      {
-        "id": "mWjih8MYECE",
-        "title": "Come with us to Allegro Pizza!",
-        "published": "2026-12-06",
-        "views": 13,
-        "likes": 0
       }
     ]
   },
@@ -5474,7 +5474,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-29T04:58:09Z",
+  "generated_at": "2026-12-29T05:28:15Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
