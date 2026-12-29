@@ -5097,10 +5097,43 @@
           "last_ok": "2026-12-28"
         }
       }
+    },
+    {
+      "date": "2026-12-29",
+      "platforms": {
+        "instagram": {
+          "followers": 811,
+          "following": 286,
+          "posts": 598,
+          "source": "scrape",
+          "last_ok": "2026-12-29"
+        },
+        "tiktok": {
+          "followers": 162,
+          "following": 39,
+          "likes": 15400,
+          "videos": 491,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-29"
+        },
+        "youtube": {
+          "followers": 272,
+          "videos": 293,
+          "views": 487016,
+          "source": "scrape",
+          "last_ok": "2026-12-29"
+        },
+        "linkedin": {
+          "followers": 15,
+          "source": "scrape",
+          "last_ok": "2026-12-29"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-28",
+    "fetched": "2026-12-29",
     "source": "youtube-rss",
     "videos": [
       {
@@ -5128,7 +5161,7 @@
         "id": "dELc2Dd74WU",
         "title": "What's your favourite Christmas Song?",
         "published": "2026-12-25",
-        "views": 1471,
+        "views": 1466,
         "likes": 16
       },
       {
@@ -5274,18 +5307,10 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-28",
+    "fetched": "2026-12-29",
     "source": "youtube-innertube",
-    "total_scanned": 291,
+    "total_scanned": 292,
     "videos": [
-      {
-        "id": "lTLHsw1d89I",
-        "title": "POV: You're excited for Winter Break",
-        "views": 1818,
-        "kind": "short",
-        "likes": 9,
-        "published": "2026-12-25"
-      },
       {
         "id": "1UhNZtX07Qw",
         "title": "President Dr. John Nunes Introducing 12 Days of California Lutheran University Holiday Special",
@@ -5335,6 +5360,14 @@
         "published": "2024-07-10"
       },
       {
+        "id": "EnE1QWpEzkQ",
+        "title": "The Gathering Place (Crawfords Social)!",
+        "views": 96,
+        "kind": "short",
+        "likes": 0,
+        "published": "2026-12-27"
+      },
+      {
         "id": "8BodcyEOcQc",
         "title": "Skip Coldstone: THIS is the Thousand Oaks Ice Cream Spot You Need",
         "views": 81,
@@ -5345,7 +5378,7 @@
       {
         "id": "2NrKUhcTDkw",
         "title": "The W.R.A.C",
-        "views": 60,
+        "views": 72,
         "kind": "short",
         "likes": 1,
         "published": "2026-12-26"
@@ -5441,7 +5474,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-28T23:53:06Z",
+  "generated_at": "2026-12-29T00:23:44Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
