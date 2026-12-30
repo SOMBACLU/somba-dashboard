@@ -5130,10 +5130,43 @@
           "last_ok": "2026-12-29"
         }
       }
+    },
+    {
+      "date": "2026-12-30",
+      "platforms": {
+        "instagram": {
+          "followers": 812,
+          "following": 286,
+          "posts": 599,
+          "source": "scrape",
+          "last_ok": "2026-12-30"
+        },
+        "tiktok": {
+          "followers": 162,
+          "following": 39,
+          "likes": 15400,
+          "videos": 491,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-30"
+        },
+        "youtube": {
+          "followers": 272,
+          "videos": 294,
+          "views": 488208,
+          "source": "scrape",
+          "last_ok": "2026-12-30"
+        },
+        "linkedin": {
+          "followers": 15,
+          "source": "scrape",
+          "last_ok": "2026-12-30"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-29",
+    "fetched": "2026-12-30",
     "source": "youtube-rss",
     "videos": [
       {
@@ -5161,7 +5194,7 @@
         "id": "lTLHsw1d89I",
         "title": "POV: You're excited for Winter Break",
         "published": "2026-12-26",
-        "views": 1920,
+        "views": 1931,
         "likes": 9
       },
       {
@@ -5307,10 +5340,18 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-29",
+    "fetched": "2026-12-30",
     "source": "youtube-innertube",
-    "total_scanned": 292,
+    "total_scanned": 293,
     "videos": [
+      {
+        "id": "EpwZiMsQ0PQ",
+        "title": "POV: Athletes over break",
+        "views": 1050,
+        "kind": "short",
+        "likes": 12,
+        "published": "2026-12-28"
+      },
       {
         "id": "1UhNZtX07Qw",
         "title": "President Dr. John Nunes Introducing 12 Days of California Lutheran University Holiday Special",
@@ -5362,9 +5403,9 @@
       {
         "id": "EnE1QWpEzkQ",
         "title": "The Gathering Place (Crawfords Social)!",
-        "views": 96,
+        "views": 108,
         "kind": "short",
-        "likes": 0,
+        "likes": 1,
         "published": "2026-12-27"
       },
       {
@@ -5374,14 +5415,6 @@
         "kind": "video",
         "likes": 2,
         "published": "2024-08-16"
-      },
-      {
-        "id": "2NrKUhcTDkw",
-        "title": "The W.R.A.C",
-        "views": 72,
-        "kind": "short",
-        "likes": 1,
-        "published": "2026-12-26"
       },
       {
         "id": "uA-XRJ_agaY",
@@ -5402,7 +5435,7 @@
       {
         "id": "IGwHo9wANIY",
         "title": "Come with us to Allegro Pizza!",
-        "views": 3,
+        "views": 4,
         "kind": "video",
         "likes": 0,
         "published": "2026-12-23"
@@ -5432,7 +5465,7 @@
         },
         "period_days": 30,
         "source": "instagram-insights-manual",
-        "posts": 26,
+        "posts": 27,
         "posts_source": "derived-from-snapshots"
       },
       "tiktok": {
@@ -5474,7 +5507,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-29T23:00:07Z",
+  "generated_at": "2026-12-30T00:07:50Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
