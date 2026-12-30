@@ -5170,31 +5170,45 @@
     "source": "youtube-rss",
     "videos": [
       {
+        "id": "UuU7HYlFi9I",
+        "title": "POV: Me while my final grades get posted",
+        "published": "2026-12-30",
+        "views": 924,
+        "likes": 11
+      },
+      {
+        "id": "DgGCF-Qlaxg",
+        "title": "Ready for spring semester?",
+        "published": "2026-12-30",
+        "views": 203,
+        "likes": 3
+      },
+      {
         "id": "EpwZiMsQ0PQ",
         "title": "POV: Athletes over break",
         "published": "2026-12-29",
-        "views": 1052,
-        "likes": 12
+        "views": 1236,
+        "likes": 14
       },
       {
         "id": "EnE1QWpEzkQ",
         "title": "The Gathering Place (Crawfords Social)!",
         "published": "2026-12-28",
-        "views": 108,
+        "views": 110,
         "likes": 1
       },
       {
         "id": "2NrKUhcTDkw",
         "title": "The W.R.A.C",
         "published": "2026-12-27",
-        "views": 72,
+        "views": 74,
         "likes": 1
       },
       {
         "id": "lTLHsw1d89I",
         "title": "POV: You're excited for Winter Break",
         "published": "2026-12-26",
-        "views": 1931,
+        "views": 1948,
         "likes": 9
       },
       {
@@ -5243,7 +5257,7 @@
         "id": "ywIDoiC_QP8",
         "title": "POV my brain during finals",
         "published": "2026-12-12",
-        "views": 1371,
+        "views": 1372,
         "likes": 37
       },
       {
@@ -5259,20 +5273,6 @@
         "published": "2026-12-10",
         "views": 14,
         "likes": 0
-      },
-      {
-        "id": "ziyYbKOYDls",
-        "title": "Get to know THE AUX!",
-        "published": "2026-12-09",
-        "views": 92,
-        "likes": 0
-      },
-      {
-        "id": "KbYmPs9zNpA",
-        "title": "POV: Student Athletes are late to practice",
-        "published": "2026-12-07",
-        "views": 1220,
-        "likes": 6
       }
     ]
   },
@@ -5507,7 +5507,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-30T07:36:13Z",
+  "generated_at": "2026-12-30T09:16:30Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
