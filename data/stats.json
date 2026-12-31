@@ -5163,6 +5163,39 @@
           "last_ok": "2026-12-30"
         }
       }
+    },
+    {
+      "date": "2026-12-31",
+      "platforms": {
+        "instagram": {
+          "followers": 812,
+          "following": 285,
+          "posts": 601,
+          "source": "scrape",
+          "last_ok": "2026-12-31"
+        },
+        "tiktok": {
+          "followers": 162,
+          "following": 39,
+          "likes": 15400,
+          "videos": 491,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2026-12-31"
+        },
+        "youtube": {
+          "followers": 272,
+          "videos": 296,
+          "views": 489750,
+          "source": "scrape",
+          "last_ok": "2026-12-31"
+        },
+        "linkedin": {
+          "followers": 15,
+          "source": "scrape",
+          "last_ok": "2026-12-31"
+        }
+      }
     }
   ],
   "recent_videos": {
@@ -5340,17 +5373,25 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-30",
+    "fetched": "2026-12-31",
     "source": "youtube-innertube",
-    "total_scanned": 293,
+    "total_scanned": 295,
     "videos": [
       {
-        "id": "EpwZiMsQ0PQ",
-        "title": "POV: Athletes over break",
-        "views": 1050,
+        "id": "UuU7HYlFi9I",
+        "title": "POV: Me while my final grades get posted",
+        "views": 1148,
         "kind": "short",
-        "likes": 12,
-        "published": "2026-12-28"
+        "likes": 14,
+        "published": "2026-12-29"
+      },
+      {
+        "id": "DgGCF-Qlaxg",
+        "title": "Ready for spring semester?",
+        "views": 983,
+        "kind": "short",
+        "likes": 21,
+        "published": "2026-12-29"
       },
       {
         "id": "1UhNZtX07Qw",
@@ -5401,14 +5442,6 @@
         "published": "2024-07-10"
       },
       {
-        "id": "EnE1QWpEzkQ",
-        "title": "The Gathering Place (Crawfords Social)!",
-        "views": 108,
-        "kind": "short",
-        "likes": 1,
-        "published": "2026-12-27"
-      },
-      {
         "id": "8BodcyEOcQc",
         "title": "Skip Coldstone: THIS is the Thousand Oaks Ice Cream Spot You Need",
         "views": 81,
@@ -5435,7 +5468,7 @@
       {
         "id": "IGwHo9wANIY",
         "title": "Come with us to Allegro Pizza!",
-        "views": 4,
+        "views": 5,
         "kind": "video",
         "likes": 0,
         "published": "2026-12-23"
@@ -5507,7 +5540,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-30T23:40:59Z",
+  "generated_at": "2026-12-31T05:39:36Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
