@@ -5219,7 +5219,7 @@
         "youtube": {
           "followers": 272,
           "videos": 296,
-          "views": 490865,
+          "views": 490882,
           "source": "scrape",
           "last_ok": "2027-01-01"
         },
@@ -5531,7 +5531,7 @@
         },
         "period_days": 30,
         "source": "instagram-insights-manual",
-        "posts": 26,
+        "posts": 27,
         "posts_source": "derived-from-snapshots"
       },
       "tiktok": {
@@ -5573,7 +5573,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2027-01-01T15:47:45Z",
+  "generated_at": "2027-01-01T18:54:52Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
