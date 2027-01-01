@@ -5196,31 +5196,64 @@
           "last_ok": "2026-12-31"
         }
       }
+    },
+    {
+      "date": "2027-01-01",
+      "platforms": {
+        "instagram": {
+          "followers": 812,
+          "following": 285,
+          "posts": 601,
+          "source": "scrape",
+          "last_ok": "2027-01-01"
+        },
+        "tiktok": {
+          "followers": 162,
+          "following": 39,
+          "likes": 15000,
+          "videos": 478,
+          "mutuals": 18,
+          "source": "scrape",
+          "last_ok": "2027-01-01"
+        },
+        "youtube": {
+          "followers": 272,
+          "videos": 294,
+          "views": 490829,
+          "source": "scrape",
+          "last_ok": "2027-01-01"
+        },
+        "linkedin": {
+          "followers": 15,
+          "source": "scrape",
+          "last_ok": "2027-01-01"
+        }
+      }
     }
   ],
   "recent_videos": {
-    "fetched": "2026-12-31",
+    "fetched": "2027-01-01",
     "source": "youtube-rss",
     "videos": [
       {
         "id": "UuU7HYlFi9I",
         "title": "POV: Me while my final grades get posted",
         "published": "2026-12-30",
-        "views": 1202,
-        "likes": 14
+        "views": 1203,
+        "likes": 15
       },
       {
         "id": "DgGCF-Qlaxg",
         "title": "Ready for spring semester?",
         "published": "2026-12-30",
-        "views": 1133,
+        "views": 1140,
         "likes": 21
       },
       {
         "id": "EpwZiMsQ0PQ",
         "title": "POV: Athletes over break",
         "published": "2026-12-29",
-        "views": 1239,
+        "views": 1238,
         "likes": 14
       },
       {
@@ -5373,22 +5406,22 @@
     ]
   },
   "top_videos": {
-    "fetched": "2026-12-31",
+    "fetched": "2027-01-01",
     "source": "youtube-innertube",
-    "total_scanned": 295,
+    "total_scanned": 296,
     "videos": [
       {
         "id": "UuU7HYlFi9I",
         "title": "POV: Me while my final grades get posted",
-        "views": 1148,
+        "views": 1203,
         "kind": "short",
-        "likes": 14,
+        "likes": 15,
         "published": "2026-12-29"
       },
       {
         "id": "DgGCF-Qlaxg",
         "title": "Ready for spring semester?",
-        "views": 983,
+        "views": 1140,
         "kind": "short",
         "likes": 21,
         "published": "2026-12-29"
@@ -5540,7 +5573,7 @@
     ],
     "sample_note": "TikTok figures are illustrative placeholders pending real numbers from Creator tools > Analytics. Instagram and YouTube are measured."
   },
-  "generated_at": "2026-12-31T21:17:45Z",
+  "generated_at": "2027-01-01T00:18:20Z",
   "benchmarks": {
     "sector": "Higher education",
     "note": "Published sector benchmarks — the dashboard only compares each one to a SOMBA rate measured the same way (see 'basis'). To update: change value, source, source_url, data_period, retrieved. Nothing else. youtube uses SociaVault's Education & How-to median (no higher-ed-specific YouTube benchmark is published; swap it if a stronger source appears). LinkedIn is intentionally empty — the page has 3 followers, so a sector benchmark would be meaningless. See ENGAGEMENT-DATA.md.",
